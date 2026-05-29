@@ -1,0 +1,6 @@
+{
+  "name": "Mini Finanzas",
+  "description": "Una aplicación simple, rápida y moderna para registrar ingresos, gastos y controlar tu balance financiero.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
